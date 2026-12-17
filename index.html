@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <a href="#home" class="logo"></a>
+
+            <button type="button" class="hamburger" id="hamburger-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav>
+                <ul class="menu" id="menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="container">
+                <h1>안녕하세요. 데이터와 웹을 공부하는 이다예입니다</h1>
+
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="container">
+                <h2 data-aos="fade-up">About</h2>
+                <div class="about-box" data-aos="fade-up">
+                    <img src="./images/profile.jpg" alt="프로필">
+                    <div class="about-text">
+                        <p>삼육대학교 컴퓨터공학과 3학년 이다예입니다.
+                        데이터분석과 웹을 공부하고 있습니다.
+                        사용자에 의한, 사용자를 위한 서비스를 만들고 싶습니다.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="skills">
+            <div class="container">
+                <h2>Skills</h2>
+                <ul class="skills-list">
+                    <li>HTML, CSS, JavaScript, C, SQL</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="projects">
+            <div class="container">
+                <h2 data-aos="fade-up">Projects</h2>
+
+                <div class="cards">
+                    <article class="card" data-aos="fade-up">
+                        <img src="./images/work1.png" alt="작품1">
+                        <div class="card-body">
+                            <h3>회원가입 페이지</h3>
+                            <p>html을 사용하여 제작한 간단한 회원가입 폼 화면입니다. 웹프로그래밍 수업에서 배웠던 table, tr, td 태그를 이용해 입력 항목은 표 형태로 정리했고, select와 option 태그를 사용해 선택 항목을 구성했습니다.</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="cards">
+                    <article class="card">
+                        <img src="./images/work2.png" alt="작품2">
+                        <div class="card-body">
+                            <h3>토스 비즈니스  클론 코딩</h3>
+                            <p>토스 비즈니스 홈페이지를 참고해 html, css를 사용하여 클론 코딩한 작업물입니다. css에서 flex를 활용해 카드의 레이아웃을 정리했고, 햄버거 메뉴를 구성하며 작은 화면에서도 헤더가 열릴 수 있도록 구현하며 css의 기본적인 배치와 반응형을 익혔습니다.</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="cards">
+                    <article class="card">
+                        <img src="./images/work3.png" alt="작품3">
+                        <div class="card-body">
+                            <h3>다익스트라 알고리즘 기반 최단 경로 구하기</h3>
+                            <p>자료구조 수업 과제로 c를 사용해 구현한 다익스트라 알고리즘 기반 최단경로 탐색 프로그램입니다. 정점과 간선을 바탕으로 출발지에서 목적지까지의 최단 거리를 구하고 그 경로를 출력하도록 작성했습니다.</p>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container">
+                <h2>Contact</h2>
+                <div class="contact-box">
+                <p>010-3727-6873</p>
+                <p>이메일: ldy1234@naver.com</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 이다예. All rights reserved.</p>
+    </footer>
+
+    <div class="overlay" id="modal">
+        <div class="modal-box">
+            <button type="button" class="close">X</button>
+            <h3 id="m-title"></h3>
+            <p id="m-text"></p>
+        </div>
+    </div>
+    <script src="https://unpkg.com/aos@2.3.2/dist/aos.js"></script>
+    <script src="./js/script.js"></script>
+</body>
+</html>
